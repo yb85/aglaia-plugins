@@ -41,3 +41,25 @@ jobs:
           # more missing module.
           python -m pip install -q ./aglaia
           python aglaia/scripts/build_plugin_index.py registry --check
+
+      - name: Index signature (minisign)
+        working-directory: registry
+        env:
+          # The public half of the offline key; the same value as
+          # INDEX_PUBLIC_KEY in aglaia/app_data/plugin_registry.py.
+          INDEX_PUBLIC_KEY: RWQc0Hix6P05oW+V7bZ8L/v4klJktoi8QrGQzBe3WctciGhufX4kwlGi
+        run: |
+          sudo apt-get install -y -qq minisign >/dev/null
+          if minisign -Vqm index.json -x index.json.minisig -P "$INDEX_PUBLIC_KEY"; then
+            echo "index.json signature verifies"
+            exit 0
+          fi
+          # Between a merge and the maintainer's offline signature the pair
+          # does not match; clients keep the last copy that verified. A PR
+          # cannot sign (no key in CI), so it only warns there; on main a
+          # red run is the reminder to sign.
+          msg="index.json is not signed by the registry key: run minisign -Sm index.json (see README)"
+          if [ "${{ github.event_name }}" = "push" ]; then
+            echo "::error::$msg"; exit 1
+          fi
+          echo "::warning::$msg"

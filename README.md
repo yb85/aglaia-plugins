@@ -24,6 +24,7 @@ What this registry actually provides:
 | Every PR is read by a person | catches anything a reader would catch |
 | **No plugin ever installs a dependency** | removes the entire supply-chain vector |
 | Per-file sha256 in the index | a tampered download is refused |
+| The index is signed offline (minisign) | a tampered or forged index is refused |
 | Declared capabilities, shown before install | you consent to *this* behaviour |
 | Automated import scan | catches accidents and obvious exfiltration |
 
@@ -50,3 +51,25 @@ allow-list, and the libraries Aglaïa already ships.
 
 `index.json` is **generated**. Never edit it by hand; CI regenerates it and
 fails the PR if the committed copy is stale.
+
+## Signing the index (maintainer)
+
+Aglaïa refuses an `index.json` whose `index.json.minisig` does not verify
+against the public key compiled into the app:
+
+```
+untrusted comment: minisign public key A139FDE8B178D01C
+RWQc0Hix6P05oW+V7bZ8L/v4klJktoi8QrGQzBe3WctciGhufX4kwlGi
+```
+
+The secret key never leaves the maintainer's machine; CI cannot sign. After
+each merge that changes `index.json`, on `main`:
+
+```bash
+minisign -Sm index.json -s ~/.minisign/aglaia-plugins.key \
+         -t "aglaia-plugins index $(git rev-parse --short HEAD)"
+git add index.json.minisig && git commit -m "chore: sign the index" && git push
+```
+
+Until then CI on `main` is red and clients keep the last index that verified:
+a late signature delays new plugins, it does not break the store.
