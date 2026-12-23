@@ -31,7 +31,7 @@ license  = "MIT"                 # SPDX id, matching LICENSE
 entry    = "send_to_folder.py"
 
 [requires]
-aglaia  = ">=0.1.0rc5,<0.2"
+aglaia  = ">=0.1.0rc5,<2"
 python  = ">=3.12"
 api     = 1                      # aglaia.plugin_api major
 imports = []                     # third-party modules you will import

@@ -513,6 +513,7 @@ class StampRemoverOption(AbstractProcessorOption):
 
 class StampRemover(AbstractImageProcessor):
     name = "StampRemover"
+    LABEL = "Remove stamps"
     SUMMARY = ("Find library stamps by SIFT and mark them for erasure "
                "(meta.erase). Changes no pixels.")
     OPTION_CLASS = StampRemoverOption
