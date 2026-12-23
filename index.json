@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "api": 1,
-  "generated_at": "2026-12-23T19:58:39Z",
+  "generated_at": "2026-12-23T20:03:48Z",
   "plugins": [
     {
       "slug": "send-to-calibre",
       "kind": "destinations",
       "name": "Export to Calibre server",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Add a finished export to a Calibre content server's library.",
       "author": "Aglaïa <aglaia@bibli.cc>",
       "license": "MIT",
       "homepage": "https://aglaia.bibli.cc",
-      "source_url": "https://github.com/yb85/aglaia-plugins/tree/3d7d9c2f6f0e82efe821d501ebce20b554e3f0bc/destinations/send-to-calibre",
+      "source_url": "https://github.com/yb85/aglaia-plugins/tree/c1ef67ebfe96e73738f0ecb93695e4f01ef2a0ec/destinations/send-to-calibre",
       "requires": {
-        "aglaia": ">=0.1.0rc5,<0.2",
+        "aglaia": ">=0.1.0rc5,<2",
         "python": ">=3.12"
       },
       "api": 1,
@@ -30,7 +30,7 @@
       ],
       "files": {
         "send_to_calibre.py": "sha256:5dd338c3003c78de6a9293e37487d445581d398ee4f3f49a2c7e1da2032701eb",
-        "aglaia-plugin.toml": "sha256:cc5641ee071ce7a1c559d0347d70b5f5c73601c030eb61a0e9d2027deb5d05a8",
+        "aglaia-plugin.toml": "sha256:55034c4b36badf458cc050c91a51879fc0d692fc7b7d83c52023c933f219c99c",
         "README.md": "sha256:cf0251ca6c11e4fb511a6b555f6e452cf8c2196261301b111900e44696031849",
         "LICENSE": "sha256:1ee05128708885ab4c0ace00306a9d4a0e6fd0e7e8464f24cfa665774813bf2e"
       }
@@ -39,14 +39,14 @@
       "slug": "send-to-corpus",
       "kind": "destinations",
       "name": "Export to Corpus library",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "summary": "Upload a finished export to a Corpus library instance.",
       "author": "Aglaïa <aglaia@bibli.cc>",
       "license": "MIT",
       "homepage": "https://aglaia.bibli.cc",
-      "source_url": "https://github.com/yb85/aglaia-plugins/tree/3d7d9c2f6f0e82efe821d501ebce20b554e3f0bc/destinations/send-to-corpus",
+      "source_url": "https://github.com/yb85/aglaia-plugins/tree/c1ef67ebfe96e73738f0ecb93695e4f01ef2a0ec/destinations/send-to-corpus",
       "requires": {
-        "aglaia": ">=0.1.0rc5,<0.2",
+        "aglaia": ">=0.1.0rc5,<2",
         "python": ">=3.12"
       },
       "api": 1,
@@ -62,7 +62,7 @@
       ],
       "files": {
         "send_to_corpus.py": "sha256:2f9bbe8a565dcd76c04f85da3b6457b9503f63ab66e99a469fecf96af4e33e4e",
-        "aglaia-plugin.toml": "sha256:4d13454dbd9494182f566cf46526ca24296f3e223a8e046c65eafb50f2df1aa5",
+        "aglaia-plugin.toml": "sha256:722c2091ef298859ca98cc58885e8c451e6515ae71fc5b7bbd7a85ce3426e019",
         "README.md": "sha256:188ba77bbe40d7b3dc086cc5b85c6816a1bb8960c552b7e1f79be0efec2ef8d7",
         "LICENSE": "sha256:1ee05128708885ab4c0ace00306a9d4a0e6fd0e7e8464f24cfa665774813bf2e"
       }
@@ -71,14 +71,14 @@
       "slug": "send-to-folder",
       "kind": "destinations",
       "name": "Export to a folder",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Copy a finished export into a folder — synced, watched, or plain.",
       "author": "Aglaïa <aglaia@bibli.cc>",
       "license": "MIT",
       "homepage": "https://aglaia.bibli.cc",
-      "source_url": "https://github.com/yb85/aglaia-plugins/tree/3d7d9c2f6f0e82efe821d501ebce20b554e3f0bc/destinations/send-to-folder",
+      "source_url": "https://github.com/yb85/aglaia-plugins/tree/c1ef67ebfe96e73738f0ecb93695e4f01ef2a0ec/destinations/send-to-folder",
       "requires": {
-        "aglaia": ">=0.1.0rc5,<0.2",
+        "aglaia": ">=0.1.0rc5,<2",
         "python": ">=3.12"
       },
       "api": 1,
@@ -92,7 +92,7 @@
       "imports": [],
       "files": {
         "send_to_folder.py": "sha256:2944b550920389ffa064a8e19144174f4fb33848512da550a3b27d2f8c2cf77a",
-        "aglaia-plugin.toml": "sha256:455180ee07c8a8ad4ceb79f3c7b4a69f3f2eb813ccd94a43d316b7a553662a9a",
+        "aglaia-plugin.toml": "sha256:d4695ba9a1ed10921e6a7fe01ce6143fa76652af7cebf1d7bed280581c3cbb87",
         "README.md": "sha256:cccc10932f745a849d89e3386e0964a054dc0857aa66b79bbd5adb22e9098672",
         "LICENSE": "sha256:1ee05128708885ab4c0ace00306a9d4a0e6fd0e7e8464f24cfa665774813bf2e"
       }
@@ -101,14 +101,14 @@
       "slug": "send-to-kindle",
       "kind": "destinations",
       "name": "Export to Kindle by email",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "summary": "Mail a finished export to a Kindle address.",
       "author": "Aglaïa <aglaia@bibli.cc>",
       "license": "MIT",
       "homepage": "https://aglaia.bibli.cc",
-      "source_url": "https://github.com/yb85/aglaia-plugins/tree/3d7d9c2f6f0e82efe821d501ebce20b554e3f0bc/destinations/send-to-kindle",
+      "source_url": "https://github.com/yb85/aglaia-plugins/tree/c1ef67ebfe96e73738f0ecb93695e4f01ef2a0ec/destinations/send-to-kindle",
       "requires": {
-        "aglaia": ">=0.1.0rc5,<0.2",
+        "aglaia": ">=0.1.0rc5,<2",
         "python": ">=3.12"
       },
       "api": 1,
@@ -122,7 +122,7 @@
       "imports": [],
       "files": {
         "send_to_kindle.py": "sha256:6365bf0ef6034eb758d4d79d0d5463131f040e69712ba3fffa48e517a6200686",
-        "aglaia-plugin.toml": "sha256:ebe248a5d0c126dfdd7a8f9039cbdd9be09c51c00051376693b1501e648c8ec0",
+        "aglaia-plugin.toml": "sha256:5e7410f3837544d336e2a2e49d0c5cf8fee9fcb14c22a71d558b28a396dfe51f",
         "README.md": "sha256:ffc30720bb979d863df771a520bc3693aef2b895b886ee17932c072a30b83183",
         "LICENSE": "sha256:1ee05128708885ab4c0ace00306a9d4a0e6fd0e7e8464f24cfa665774813bf2e"
       }
@@ -136,9 +136,9 @@
       "author": "Aglaïa <aglaia@bibli.cc>",
       "license": "MIT",
       "homepage": "https://aglaia.bibli.cc",
-      "source_url": "https://github.com/yb85/aglaia-plugins/tree/3d7d9c2f6f0e82efe821d501ebce20b554e3f0bc/processors/stamp-remover",
+      "source_url": "https://github.com/yb85/aglaia-plugins/tree/c1ef67ebfe96e73738f0ecb93695e4f01ef2a0ec/processors/stamp-remover",
       "requires": {
-        "aglaia": ">=0.1.0rc5,<0.2",
+        "aglaia": ">=0.1.0rc5,<2",
         "python": ">=3.12"
       },
       "api": 1,
@@ -156,7 +156,7 @@
       ],
       "files": {
         "stamp_remover.py": "sha256:389c6d97c5a04f28fdf12b891f04f8fc38630559139dd9a46e09e0e90f5bb6b4",
-        "aglaia-plugin.toml": "sha256:6cf5fbc35d262e2501b6c821944f44e7839a453ae258d8862911f849c959794d",
+        "aglaia-plugin.toml": "sha256:4aa2668ccc26e94a1dbfeb586d721e14e63132db3a2edf94d01e212ba1f8bea3",
         "README.md": "sha256:4bd2e9887c0a8fc9b026a567cac561221f4e3c7a4ef0c03f14bc7e5df0625ebc",
         "LICENSE": "sha256:1ee05128708885ab4c0ace00306a9d4a0e6fd0e7e8464f24cfa665774813bf2e"
       }
