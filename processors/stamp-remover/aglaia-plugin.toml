@@ -9,7 +9,7 @@ license  = "MIT"
 entry    = "stamp_remover.py"
 
 [requires]
-aglaia  = ">=0.1.0rc5,<0.2"
+aglaia  = ">=0.1.0rc5,<2"
 python  = ">=3.12"
 api     = 1
 imports = ["cv2", "numpy", "PySide6"]
